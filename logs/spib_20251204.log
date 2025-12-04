@@ -1,0 +1,190 @@
+2025-12-04 14:54:57.088 - main - INFO - Iniciando SPIB...
+2025-12-04 14:54:59.727 - interface.gui_main - INFO - Gerando dados simulados...
+2025-12-04 14:54:59.729 - dados.coletor_ipca - INFO - Iniciando simulação de IPCA para 20 anos.
+2025-12-04 14:54:59.749 - dados.coletor_ipca - INFO - Simulação de IPCA concluída com sucesso.
+2025-12-04 14:54:59.749 - dados.coletor_cambio - INFO - Gerando série simulada de Câmbio (USD/BRL).
+2025-12-04 14:54:59.755 - dados.coletor_cambio - INFO - Série de Câmbio gerada.
+2025-12-04 14:54:59.755 - dados.coletor_juros - INFO - Calculando Taxa Selic simulada via Regra de Taylor.
+2025-12-04 14:54:59.760 - dados.processador - INFO - Consolidando datasets.
+2025-12-04 14:54:59.762 - interface.gui_main - INFO - Dados gerados: 240 observações.
+2025-12-04 14:54:59.771 - interface.gui_main - INFO -                 IPCA  ...     Selic
+Data                  ...          
+2000-01-31  0.005993  ...  0.227849
+2000-02-29  0.011217  ...  0.227849
+2000-03-31  0.017878  ...  0.227849
+2000-04-30  0.036429  ...  0.413499
+2000-05-31  0.030456  ...  0.530245
+
+[5 rows x 3 columns]
+2025-12-04 14:56:38.787 - main - INFO - Iniciando SPIB...
+2025-12-04 14:56:41.319 - interface.gui_main - INFO - Gerando dados simulados...
+2025-12-04 14:56:41.320 - dados.coletor_ipca - INFO - Iniciando simulação de IPCA para 20 anos.
+2025-12-04 14:56:41.348 - dados.coletor_ipca - INFO - Simulação de IPCA concluída com sucesso.
+2025-12-04 14:56:41.348 - dados.coletor_cambio - INFO - Gerando série simulada de Câmbio (USD/BRL).
+2025-12-04 14:56:41.351 - dados.coletor_cambio - INFO - Série de Câmbio gerada.
+2025-12-04 14:56:41.351 - dados.coletor_juros - INFO - Calculando Taxa Selic simulada via Regra de Taylor.
+2025-12-04 14:56:41.355 - dados.processador - INFO - Consolidando datasets.
+2025-12-04 14:56:41.358 - interface.gui_main - INFO - Dados gerados: 240 observações.
+2025-12-04 14:56:41.378 - interface.gui_main - INFO -                 IPCA  ...     Selic
+Data                  ...          
+2000-01-31  0.005993  ...  0.227849
+2000-02-29  0.011217  ...  0.227849
+2000-03-31  0.017878  ...  0.227849
+2000-04-30  0.036429  ...  0.413499
+2000-05-31  0.030456  ...  0.530245
+
+[5 rows x 3 columns]
+2025-12-04 14:56:43.074 - interface.gui_main - INFO - Iniciando treinamento do modelo STHEML...
+2025-12-04 14:56:43.078 - interface.gui_main - INFO - Executando Otimização Genética para parâmetro 'd' (memória longa)...
+2025-12-04 14:56:43.078 - dados.processador - INFO - Criando features de lag: [1, 3, 6, 12]
+2025-12-04 14:56:43.085 - modelo.otimizador - INFO - Iniciando otimização genética de hiperparâmetros.
+2025-12-04 14:56:43.085 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.8421
+2025-12-04 14:56:43.097 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.098 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.8891
+2025-12-04 14:56:43.107 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.107 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.0776
+2025-12-04 14:56:43.113 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.113 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.5907
+2025-12-04 14:56:43.118 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.120 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.1326
+2025-12-04 14:56:43.131 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.132 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.0373
+2025-12-04 14:56:43.141 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.141 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.4841
+2025-12-04 14:56:43.146 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.146 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.8810
+2025-12-04 14:56:43.151 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.151 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.8138
+2025-12-04 14:56:43.157 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.158 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.9726
+2025-12-04 14:56:43.162 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.163 - modelo.otimizador - INFO - Geração 0: Novo melhor d=0.8138 (MSE=168.815184)
+2025-12-04 14:56:43.164 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.9106
+2025-12-04 14:56:43.169 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.170 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.7807
+2025-12-04 14:56:43.175 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.175 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.9205
+2025-12-04 14:56:43.180 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.180 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.8240
+2025-12-04 14:56:43.185 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.186 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.8388
+2025-12-04 14:56:43.192 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.192 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.7668
+2025-12-04 14:56:43.197 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.197 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.8235
+2025-12-04 14:56:43.201 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.203 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.8401
+2025-12-04 14:56:43.211 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.211 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.9562
+2025-12-04 14:56:43.215 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.216 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.7375
+2025-12-04 14:56:43.221 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.222 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.8378
+2025-12-04 14:56:43.226 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.226 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.7671
+2025-12-04 14:56:43.231 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.231 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.7265
+2025-12-04 14:56:43.236 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.237 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.6620
+2025-12-04 14:56:43.241 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.242 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.8789
+2025-12-04 14:56:43.246 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.247 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.7675
+2025-12-04 14:56:43.251 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.252 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.6411
+2025-12-04 14:56:43.257 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.257 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.7543
+2025-12-04 14:56:43.261 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.262 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.9185
+2025-12-04 14:56:43.266 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.266 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.7321
+2025-12-04 14:56:43.272 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.272 - modelo.otimizador - INFO - Geração 2: Novo melhor d=0.6620 (MSE=167.550773)
+2025-12-04 14:56:43.273 - interface.gui_main - INFO - Melhor parâmetro d encontrado: 0.66195
+2025-12-04 14:56:43.273 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.6620
+2025-12-04 14:56:43.278 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:43.278 - interface.gui_main - INFO - Modelo treinado com sucesso.
+2025-12-04 14:56:45.210 - interface.gui_main - INFO - Gerando previsões...
+2025-12-04 14:56:45.212 - interface.gui_main - INFO - Métricas de Avaliação:
+2025-12-04 14:56:45.212 - interface.gui_main - INFO - RMSE: 12.94414
+2025-12-04 14:56:45.212 - interface.gui_main - INFO - MAE: 12.76167
+2025-12-04 14:56:45.212 - interface.gui_main - INFO - MAPE: 11.69852
+2025-12-04 14:56:45.212 - interface.gui_main - INFO - Theil_U: 0.85663
+2025-12-04 14:56:45.302 - interface.gui_main - INFO - Relatório salvo em: /home/luiztiagowilcke188/Área de trabalho/Projetos/PrevisaoInflacaoBrasil/saidas/relatorio_final.md
+2025-12-04 14:57:21.072 - interface.gui_main - INFO - Gerando previsões...
+2025-12-04 14:57:21.131 - interface.gui_main - INFO - Métricas de Avaliação:
+2025-12-04 14:57:21.131 - interface.gui_main - INFO - RMSE: 12.94414
+2025-12-04 14:57:21.132 - interface.gui_main - INFO - MAE: 12.76167
+2025-12-04 14:57:21.133 - interface.gui_main - INFO - MAPE: 11.69852
+2025-12-04 14:57:21.133 - interface.gui_main - INFO - Theil_U: 0.85663
+2025-12-04 14:57:21.604 - interface.gui_main - INFO - Relatório salvo em: /home/luiztiagowilcke188/Área de trabalho/Projetos/PrevisaoInflacaoBrasil/saidas/relatorio_final.md
+2025-12-04 14:57:22.876 - interface.gui_main - INFO - Iniciando treinamento do modelo STHEML...
+2025-12-04 14:57:22.878 - interface.gui_main - INFO - Executando Otimização Genética para parâmetro 'd' (memória longa)...
+2025-12-04 14:57:22.879 - dados.processador - INFO - Criando features de lag: [1, 3, 6, 12]
+2025-12-04 14:57:22.931 - modelo.otimizador - INFO - Iniciando otimização genética de hiperparâmetros.
+2025-12-04 14:57:22.934 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.0833
+2025-12-04 14:57:22.956 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:22.957 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.9150
+2025-12-04 14:57:22.962 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:22.963 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.2954
+2025-12-04 14:57:22.967 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:22.968 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.3940
+2025-12-04 14:57:22.973 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:22.973 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.0368
+2025-12-04 14:57:22.980 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:22.981 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.5294
+2025-12-04 14:57:22.987 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:22.987 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.5780
+2025-12-04 14:57:22.992 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:22.993 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.7465
+2025-12-04 14:57:22.998 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:22.999 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.0817
+2025-12-04 14:57:23.004 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:23.005 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.6657
+2025-12-04 14:57:23.010 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:23.010 - modelo.otimizador - INFO - Geração 0: Novo melhor d=0.6657 (MSE=167.549924)
+2025-12-04 14:57:23.012 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.5871
+2025-12-04 14:57:23.017 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:23.018 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.7954
+2025-12-04 14:57:23.022 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:23.023 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.0581
+2025-12-04 14:57:23.028 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:23.028 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.0972
+2025-12-04 14:57:23.035 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:23.035 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.8369
+2025-12-04 14:57:23.040 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:23.040 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.6905
+2025-12-04 14:57:23.045 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:23.045 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.5672
+2025-12-04 14:57:23.050 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:23.050 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.0842
+2025-12-04 14:57:23.057 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:23.057 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.6623
+2025-12-04 14:57:23.063 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:23.063 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.0820
+2025-12-04 14:57:23.070 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:23.071 - modelo.otimizador - INFO - Geração 1: Novo melhor d=0.6623 (MSE=167.549835)
+2025-12-04 14:57:23.072 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.7090
+2025-12-04 14:57:23.077 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:23.078 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.7737
+2025-12-04 14:57:23.084 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:23.085 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.8313
+2025-12-04 14:57:23.094 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:23.094 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.7694
+2025-12-04 14:57:23.099 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:23.099 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.0971
+2025-12-04 14:57:23.105 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:23.106 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.5874
+2025-12-04 14:57:23.111 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:23.112 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.8468
+2025-12-04 14:57:23.116 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:23.117 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.7770
+2025-12-04 14:57:23.122 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:23.123 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.0586
+2025-12-04 14:57:23.130 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:23.131 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.9212
+2025-12-04 14:57:23.136 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:23.137 - interface.gui_main - INFO - Melhor parâmetro d encontrado: 0.66231
+2025-12-04 14:57:23.138 - modelo.stheml_core - INFO - Treinando modelo STHEML com d=0.6623
+2025-12-04 14:57:23.147 - modelo.stheml_core - INFO - Modelo treinado com sucesso.
+2025-12-04 14:57:23.148 - interface.gui_main - INFO - Modelo treinado com sucesso.
